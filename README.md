@@ -2,14 +2,6 @@
 
 I'm a mechatronics student. I work on robotics, automation and machine learning projects.
 
-<!-- HARDWARE: add this section above "Projects" when your first hardware repo is online.
-## Hardware projects
-
-<img src="images/PHOTO.jpg" width="420" alt="Short description of the photo">
-
-**[Project name](https://github.com/rawdaabdallah/REPO-NAME)**: what it does, in one sentence.
--->
-
 ## Projects
 
 ### [Smartphone activity recognition](https://github.com/rawdaabdallah/smartphone-activity-recognition)
