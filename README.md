@@ -1,26 +1,26 @@
-# Hi, I'm Rawda
+# About me
 
-I'm a mechatronics student. I work on robotics, automation and machine learning projects.
+I'm a mechatronics engineering student who is passionate about robotics, electronics, mechanical design and machine learning.
 
-## Projects
+I love learning how things work: how a machine is designed, what makes it move and what controls it. In robotics, all of these fields have to work together, and I enjoy learning how each one fits.
 
-### [Smartphone activity recognition](https://github.com/rawdaabdallah/smartphone-activity-recognition)
+I learn the most by building. Things rarely work the first time, so trial and error is a key part of how I work.
 
-Recognises six human activities from phone motion-sensor data. The Random Forest model reached 92.6% accuracy on people it had not seen in training.
+## Internships
+
+### [Machine learning internship, Elevvo](https://github.com/rawdaabdallah/elevvo-machine-learning-internship)
+
+Six Python projects covering regression, clustering and classification. The main one is [smartphone activity recognition](https://github.com/rawdaabdallah/smartphone-activity-recognition), which reached 92.6% accuracy on people it had not seen in training.
 
 <img src="images/activity_confusion_matrix.png" width="480" alt="Confusion matrix for six activities">
 
-### [4-DOF robotic arm](https://github.com/rawdaabdallah/codealpha_tasks)
+### [Robotics and automation internship, CodeAlpha](https://github.com/rawdaabdallah/codealpha_tasks)
 
-A SolidWorks arm with a simulated pick-and-place motion. The model and motion were generated through the SolidWorks API with AI assistance. The same repository has a healthcare robotics report, a conveyor design and a PLC packaging proposal.
+A robotic arm in SolidWorks with a simulated pick-and-place motion, a healthcare robotics report, a conveyor design and a PLC packaging proposal. The arm's model and motion were generated through the SolidWorks API with AI assistance.
 
 <img src="images/robotic_arm.png" width="360" alt="White, black and red robotic arm holding a cube">
 
-### [Machine learning internship projects](https://github.com/rawdaabdallah/elevvo-machine-learning-internship)
-
-Six Python notebooks covering regression, clustering and classification.
-
-### [AI integration internship projects](https://github.com/rawdaabdallah/NEXLEVR-AI-Integration)
+### [AI integration internship, NexLevr](https://github.com/rawdaabdallah/NEXLEVR-AI-Integration)
 
 A weather API collection, a local file assistant using MCP, and a guide to storing API keys safely.
 
